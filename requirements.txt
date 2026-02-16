@@ -1,0 +1,4 @@
+selenium>=4.0.0
+webdriver-manager
+requests
+googletrans==4.0.0rc1
